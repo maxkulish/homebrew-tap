@@ -1,6 +1,6 @@
 cask "rs-wisper" do
-  version "0.27.11"
-  sha256 "2286b2c4f26545c28cc03f58e96f8cec6101f67cc08de82210784788e4a322c3"
+  version "0.27.13"
+  sha256 "9157c30301f9f666228926e02c5103da8562bcc30959e959b3f7b3368bd9a6df"
 
   url "https://wisper.kulish.org/v#{version}/rs-wisper_#{version}_aarch64.dmg"
   name "rs-wisper"
