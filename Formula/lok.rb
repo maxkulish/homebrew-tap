@@ -1,21 +1,21 @@
 class Lok < Formula
   desc "Declarative multi-LLM orchestration across Claude, Codex, Gemini and Ollama"
   homepage "https://github.com/maxkulish/lok"
-  version "20261220.0.0"
+  version "20261220.0.1"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/maxkulish/lok/releases/download/v20261220.0.0/lok-v20261220.0.0-aarch64-apple-darwin.tar.gz"
-    sha256 "197ff0738eaaf582aa44800f24dd635bba3c25fb6f2b0ab15cd4ced31ea7c6ce"
+    url "https://github.com/maxkulish/lok/releases/download/v20261220.0.1/lok-v20261220.0.1-aarch64-apple-darwin.tar.gz"
+    sha256 "3c6290a6fd46070e40571be8db255e8b2953f6a93c192a6c393cba9a79941ddc"
   elsif OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/maxkulish/lok/releases/download/v20261220.0.0/lok-v20261220.0.0-x86_64-apple-darwin.tar.gz"
-    sha256 "e27f0190ee3c5d9b2ecdc2a238de05f8a8824937f610580828895d39b8e4a52c"
+    url "https://github.com/maxkulish/lok/releases/download/v20261220.0.1/lok-v20261220.0.1-x86_64-apple-darwin.tar.gz"
+    sha256 "70e69dbd52d1020dd259183f15c88958c5cdbc153cd54c2e36c4405be19bf187"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/maxkulish/lok/releases/download/v20261220.0.0/lok-v20261220.0.0-aarch64-unknown-linux-gnu.tar.gz"
-    sha256 "df259557d4bbb80c7381895fa77f4072dff4cfe07e8b36e07a9e6440629f72ea"
+    url "https://github.com/maxkulish/lok/releases/download/v20261220.0.1/lok-v20261220.0.1-aarch64-unknown-linux-gnu.tar.gz"
+    sha256 "bb44ee192e3e2a265beebb4e87b80352954652abb6d829e6da94a24592bd4b01"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/maxkulish/lok/releases/download/v20261220.0.0/lok-v20261220.0.0-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "6732d9866d9d8a3c958d976428a157998218d6e8302741ea81b404f459656843"
+    url "https://github.com/maxkulish/lok/releases/download/v20261220.0.1/lok-v20261220.0.1-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "2235ad7f2d02019e5a9e9336e929acb67616cac7d86ce8281669c3b962e5f9d0"
   end
 
   def install
