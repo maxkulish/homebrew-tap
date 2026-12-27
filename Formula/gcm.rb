@@ -4,17 +4,17 @@ class Gcm < Formula
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/maxkulish/gcm/releases/download/v0.9.2/gcm-v0.9.2-aarch64-apple-darwin.tar.gz"
-    sha256 "66b15db5e97a299989c63dced63cc27d7461990a8e4a93a0194aabc2fb48a677"
+    url "https://github.com/maxkulish/gcm/releases/download/v0.10.0/gcm-v0.10.0-aarch64-apple-darwin.tar.gz"
+    sha256 "68221268ddf98a1baac0857ef107e68ba387f0c24a229690aceb784161cfe95f"
   elsif OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/maxkulish/gcm/releases/download/v0.9.2/gcm-v0.9.2-x86_64-apple-darwin.tar.gz"
-    sha256 "7cec24867de7681b2379ad9593d59b4a55eaaaedabcf29f14cb93ed8e6deb384"
+    url "https://github.com/maxkulish/gcm/releases/download/v0.10.0/gcm-v0.10.0-x86_64-apple-darwin.tar.gz"
+    sha256 "19c9f35428907186708b9ee0fb9d9b83d41ace35f71c523d31699474872abd51"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/maxkulish/gcm/releases/download/v0.9.2/gcm-v0.9.2-aarch64-unknown-linux-musl.tar.gz"
-    sha256 "f11edb3b7a8d3bb73dfb84feebe8c3991b7efd7ec7ac7e34b35bbbf076fe6826"
+    url "https://github.com/maxkulish/gcm/releases/download/v0.10.0/gcm-v0.10.0-aarch64-unknown-linux-musl.tar.gz"
+    sha256 "82b90cecf44358904e87671024540cdd00b51e822a8c5aeb82c1debecb48d2a4"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/maxkulish/gcm/releases/download/v0.9.2/gcm-v0.9.2-x86_64-unknown-linux-musl.tar.gz"
-    sha256 "4a2e53fd42069e1ea3c39d36442436b59eb6c7b5a99f7a0d72b176b1f2347f8a"
+    url "https://github.com/maxkulish/gcm/releases/download/v0.10.0/gcm-v0.10.0-x86_64-unknown-linux-musl.tar.gz"
+    sha256 "d56ad1039ea3eb087c6ac89914ae3c94d86720f22ef90a9167a7b5381153d8e2"
   end
 
   def install
